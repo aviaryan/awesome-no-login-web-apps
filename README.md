@@ -163,6 +163,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [DailyMindPlay](https://dailymindplay.com/) - Free solver-verified No-Guess Minesweeper with a shared 00:00 UTC daily 16x16 board, unlimited classic boards, 3-layer logic hints, interactive pattern drills, and a local browser screenshot solver.
 
 ### Graphics, Image and Design
 
