@@ -81,6 +81,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [ShuffleChat](https://shufflechat.app/) - Free one-on-one text chat with a random stranger, without an account, camera, or microphone. A live match requires another person looking at the same time.
 
 
 ### Document Editors
