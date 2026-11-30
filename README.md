@@ -66,6 +66,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
 * [clipyouredit](https://clipyouredit.com) - Trim, crop, rotate, loop and convert video in the browser with ffmpeg.wasm. Straight cuts are lossless stream copies and files are not uploaded; re-encoding a large clip in the browser is slow.
 
+
 ### Business and Finance
 
 * [TradingView.com](https://www.tradingview.com/) - Real-time information and market insights from various exchanges. Requires an account for saving settings.
