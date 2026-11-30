@@ -52,6 +52,7 @@ To save the world from creating user accounts and installing software applicatio
 * [bfxr](http://www.bfxr.net/) - Make sound effects for your games.
 * [MP3 Cut](http://mp3cut.net/) - Online audio cutter.
 * [TwistedWeb Online](https://twistedwave.com/online/) - Powerful audio editor. Files not saved online.
+* [Audio Visualizer Online](https://audiovisualizeronline.com/) - 100% browser-local WebCodecs audio visualizer and offline video exporter with zero uploads.
 * [Filelab Audio Editor](http://www.avs4you.com) - Audio editor with basic features like trim, merge, cut audio.
 * [Until AM](http://mix.until.am/) - Online music mixer, DJ software.
 * [YOU.DJ](https://you.dj/) - Online music mixer, DJ software sourcing music from SoundCloud.
