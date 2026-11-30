@@ -184,6 +184,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [ALink 3D Model Viewer](https://tools.alinkgram.com/3d-model-viewer/) - Inspect STL, OBJ, GLB, embedded glTF and PLY meshes with orbit controls, wireframe, counts and model-unit bounds; external glTF assets, OBJ sidecar textures and Draco-compressed models are not supported.
 
 
 ### Music, Radio and Podcasts
