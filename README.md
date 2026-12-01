@@ -278,6 +278,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [Space Simulator Online](https://spacesimulator.online/) - Free in-browser 3D solar system, 6,000+ NASA exoplanet map, TESS transit lab, and galaxy-collision simulator using NASA/JPL, TESS, Gaia, and LIGO data, with no account required. Some features need WebGPU, and the code is not open source.
 
 
 <a name="text-tools"></a>
