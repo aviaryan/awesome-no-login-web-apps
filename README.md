@@ -254,6 +254,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Dadroit V Web](https://dadroit.com/vweb/) - Fast viewer for large JSON files (up to 50 MB in the browser) with a collapsible tree view, text/RegEx search, copy-path, and export of the whole file or a selected branch to JSON (formatted or minified) or CSV. Opens local files, pasted data, or URLs, including Basic/Bearer-authenticated API endpoints. Runs client-side, so no data leaves your machine.
 
 
+* [hotrepo.ai Star History](https://hotrepo.ai/star-history) - Generate GitHub star-history charts with time-range controls, logarithmic scale, SVG/PNG export and README embeds without login; highlighted Trending days cover only the site's recorded history, and charts refresh on view after 24 hours.
+
 ### Search Engines
 
 * [Iconfinder](https://www.iconfinder.com/) - Download all your favourite icons in one place.
