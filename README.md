@@ -64,6 +64,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [aremlabs WebM to MOV](https://aremlabs.com/video/webm-to-mov/) - Convert WebM to MOV in the browser with ffmpeg.wasm; a transparent WebM keeps its alpha channel as ProRes 4444 or QuickTime Animation for Premiere, Final Cut and After Effects. Files are not uploaded. The first run downloads a ~30 MB engine, and long videos are slow on low-end devices.
 
 
 ### Business and Finance
