@@ -185,6 +185,7 @@ To save the world from creating user accounts and installing software applicatio
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
 
+* [XGC Image Compressor](https://xgc.ai/tools/image-compressor/) - Compress images to a target file size in your browser without an account or upload. Lock exact pixel dimensions if needed; exports JPG only.
 
 ### Music, Radio and Podcasts
 
