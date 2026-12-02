@@ -81,6 +81,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [WA Creator](https://wa-creator.com/) - Create a WhatsApp click-to-chat link with a pre-filled message, a short link and a QR code (PNG/SVG) for phone numbers in 245 countries. Each link opens a chat with a single number only.
 
 
 ### Document Editors
