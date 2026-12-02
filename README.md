@@ -328,6 +328,7 @@ To save the world from creating user accounts and installing software applicatio
 * [lmgtfy](http://lmgtfy.com/) - When your friends are too lazy to use Google on their own.
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
+* [Friends Fill My Advent](https://friendsfillmyadvent.com) - Collaborative online advent calendar (7, 12, or 24 doors) where friends leave private daily notes and stickers without creating an account (free ad-free core, optional $4.99 theme/keepsake upgrade).
 -----
 
 ## License
