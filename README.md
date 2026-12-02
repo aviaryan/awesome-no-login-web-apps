@@ -184,6 +184,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [BriefPic Image Splitter](https://briefpic.app/en/use-cases/image-splitter) - Split images into grid tiles (PNG, JPEG, WebP, or ZIP) or multi-page US Letter and A4 poster PDFs with crop marks and 0.25-inch overlap locally in the browser; poster tiling is limited to 2x2 or 3x3 sheets and only the separate sign designer uses an account.
 
 
 ### Music, Radio and Podcasts
