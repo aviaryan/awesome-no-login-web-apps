@@ -291,6 +291,7 @@ To save the world from creating user accounts and installing software applicatio
 * [DiffNow](https://www.diffnow.com/) - Advanced, online and free File Difference checking, with options like Upload file, compare files by their links or Text Input.
 * [Write.as](https://write.as/) - Cross-platform writing and publishing tool that supports Markdown and editing / deleting past posts.
 * [Emojify](https://madelinemiller.dev/apps/emojify/) - A tool to spice up text, lyrics, or poems by adding emojis.
+* [ETeext](https://www.eteext.com/) - Styled-text editor for long posts: style only the words you choose (bold, italic, script and more) while hashtags, links and accented letters stay as they are, then copy the whole text at once. Works offline once opened, in 13 languages. Styled letters are Unicode symbols, so screen readers may not read them like normal text.
 
 
 <a name="utilities"></a>
