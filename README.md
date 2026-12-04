@@ -163,6 +163,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [PartyTurn](https://partyturn.com/) - Party games that run on one shared phone or a TV: would you rather, truth or dare, charades with a timer and team scores, Pictionary words and an imposter word game for 3 to 20 players. Clean decks, with kids versions for ages 6 to 12. Everyone plays from the same device, so there is no join-from-your-own-phone mode.
 
 ### Graphics, Image and Design
 
