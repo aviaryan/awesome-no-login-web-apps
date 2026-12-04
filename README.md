@@ -278,6 +278,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [JLPT Read Japanese Tools](https://jlptread.com/words/furigana) - Free no-login Japanese learning tools including a furigana converter, printable kana/kanji PDF worksheet generator, KanjiVG stroke-order charts, and JLPT N5–N1 graded reading stories with audio.
 
 
 <a name="text-tools"></a>
