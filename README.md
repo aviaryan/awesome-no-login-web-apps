@@ -163,6 +163,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Dehemoon](https://dehemoon.org/) - Real-time 2.5D medieval strategy MMO (inspired by Travian & Age of Empires) with 1-tap instant guest play in any browser and optional account sync.
+
 
 ### Graphics, Image and Design
 
