@@ -81,6 +81,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [My Advent With Friend](https://myadventwithfriend.com/) - Create a 24-door Advent calendar and invite friends to leave notes or plans that unlock on their December dates. Keep the private owner link to open the calendar on another device.
 
 
 ### Document Editors
