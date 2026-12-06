@@ -163,6 +163,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [PocketSpec](https://pocket-spec.com/) - Check if a Steam game runs on your Snapdragon handheld before you buy it: minimum PC specs vs Snapdragon SoCs and RAM for 3,200+ games. Free, no sign-up.
 
 ### Graphics, Image and Design
 
@@ -263,6 +264,7 @@ To save the world from creating user accounts and installing software applicatio
 * [ChooseMyPC](https://choosemypc.net/) - Search for the best combination of parts considering your requirements for your PC under a given budget.
 * [Flaticon](https://www.flaticon.com/) - Largest search engine for free icons.
 * [icon8](https://icons8.com/) - Designers, download the design stuff for free — icons, photos, UX illustrations, and music for your videos.
+* [SkillFit Lab](https://skillfitlap.com/) - Search 550+ AI agent skills by task for Claude Code and Codex, in 9 languages, with daily link checks. Free, no sign-up.
 
 
 ### Study and Education
@@ -316,6 +318,7 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
+* [Minsula](https://minsula.org/) - Free everyday measurement tools that run in the browser with no sign-up: price per unit, recipe resizing, cross-stitch sizing and print at actual size.
 
 
 ### Miscellaneous
