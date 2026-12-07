@@ -184,6 +184,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [Picslimly](https://picslimly.com/) - Free browser-local image compressor (exact KB/MB targets, PNG, SVG, GIF, WebP), Base64 converter, and watermark remover. Runs 100% in the browser without uploading files.
 
 
 ### Music, Radio and Podcasts
