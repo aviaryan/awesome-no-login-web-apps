@@ -64,6 +64,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [KeyBPMKit](https://keybpmkit.com/) - Free in-browser BPM finder, song key detector (with Camelot and Open Key codes), Click Sync beat-grid verifier, pitch/speed shifter, and LUFS loudness meter. All core audio analysis runs locally in a Web Worker with no login and no file upload; optional cloud AI stem separation requires credits beyond a free 20-second preview.
 
 
 ### Business and Finance
