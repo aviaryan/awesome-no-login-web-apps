@@ -72,6 +72,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) - Review invoice and payment XLSX, CSV, TSV or pasted tables by exact reference, with original-row evidence and CSV/JSON exports. Free for 25 selected rows per source; duplicate groups need manual review. The optional prepared download supports 10,000 selected rows per source for US$9 minimum, paid once.
 
 
 ### Communication
