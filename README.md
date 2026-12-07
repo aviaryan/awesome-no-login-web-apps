@@ -103,7 +103,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
-* [ThumbsPDF](https://thumbspdf.com/) - PDF tools that run on your device without uploading: merge, compress, split, sign, redact, OCR and convert to and from Word, Excel and PowerPoint. Long documents can be slow on older phones.
+* [ThumbsPDF](https://thumbspdf.com/) - PDF tools that run on your device without uploading: merge, compress, split, sign, redact, OCR and convert to and from Word, Excel and PowerPoint.
 
 <a name="drawing"></a>
 ### Drawing
@@ -185,7 +185,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
-* [ThumbsPhoto](https://thumbsphoto.com/) - Photo tools that run on your device without uploading: remove background, compress, resize, convert, crop, upscale and image to text. Large photos can be slow on older phones.
+* [ThumbsPhoto](https://thumbsphoto.com/) - Photo tools that run on your device without uploading: remove background, compress, resize, convert, crop, upscale and image to text.
 
 
 ### Music, Radio and Podcasts
