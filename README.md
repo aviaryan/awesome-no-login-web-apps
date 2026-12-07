@@ -73,6 +73,7 @@ To save the world from creating user accounts and installing software applicatio
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
 
+* [ShipFormKit](https://shipformkit.com/) - Generate printable international shipping documents (Commercial Invoice, Bill of Lading, Packing List, USMCA Certificate of Origin) and U.S. trucking cost calculators in the browser with PDF/Excel export and no account required.
 
 ### Communication
 
