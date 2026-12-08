@@ -134,6 +134,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [Mint 3D Model Converter](https://mint.gg/3d-model-converter) - Convert OBJ, STL, PLY, FBX, 3MF, DAE, 3DS and glTF models to GLB, glTF, STL, OBJ, 3MF, FBX, STEP or USDZ in the browser; files are not uploaded and no account is needed. Models are limited to 100 MiB, and formats such as STL keep no materials or textures.
 
 
 ### File Hosting/Sharing
