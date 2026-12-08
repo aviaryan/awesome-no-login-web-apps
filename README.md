@@ -278,6 +278,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [MMGrid](https://mmgrid.com/) - Client-side printable graph paper, coordinate plane, and minimalist table generator (45 templates across US Letter, A4, A5, Legal, 11x17, and A3) exporting exact 1:1 scale vector PDFs (1–50 pages with `/PrintScaling /None`), 300 DPI PNGs, and SVGs without watermarks or login; custom presets are shared via URL rather than cloud sync.
 
 
 <a name="text-tools"></a>
