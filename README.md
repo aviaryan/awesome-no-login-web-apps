@@ -44,6 +44,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Study and Education](#study-and-education)
 * [Text based tools](#text-tools)
 * [Utilities (uncategorized)](#utilities)
+* [Region/Country-Specific](#regioncountry-specific)
 * [Miscellaneous](#miscellaneous)
 
 
@@ -103,6 +104,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [Aafnopan PDF Tools](https://aafnopan.com/tools/pdf/) - 18 PDF tools in one place (merge, split, compress, sign, watermark, protect, and convert to or from Word, Excel and PowerPoint); files are processed on the server and not stored, with a 25 MB limit.
 
 <a name="drawing"></a>
 ### Drawing
@@ -317,6 +319,10 @@ To save the world from creating user accounts and installing software applicatio
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
 
+
+### Region/Country-Specific
+
+* [Nepal Trek Cost Calculator](https://aafnopan.com/tools/trek-cost-calculator/) - Estimates permits, food and lodging, transport, guide and porter costs for 10 Nepal treks in USD and NPR, with editable daily rates; results are estimates, so check permit fees with official sources.
 
 ### Miscellaneous
 
