@@ -65,6 +65,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
 
+* [Plenka TV](https://plenka.tv/en/) - Free web media center with a movies and series catalog, official trailers, public-domain Open Movies, and live TV channels with EPG — works without an account.
 
 ### Business and Finance
 
