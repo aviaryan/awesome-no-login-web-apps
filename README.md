@@ -136,6 +136,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
 
 
+* [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools, including file converters, PDF tools, image tools and AI tools. Most tools work without signup; an optional account adds sync features.
+
 ### File Hosting/Sharing
 
 * [Clyp](https://clyp.it/) - Audio sharing without limits, rich API.
