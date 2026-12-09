@@ -64,6 +64,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [phil.on Audiogram Studio](https://philon.site/free-tools/audiogram-studio) - Turns a podcast clip into a 1:1, 9:16 or 16:9 audiogram video with a live waveform, cover art and trimmed highlights, rendered in the browser with no watermark. Long clips take a while to render on low-end machines.
 
 
 ### Business and Finance
@@ -134,6 +135,8 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [phil.on PDF to JPG](https://philon.site/free-tools/pdf-to-jpg) - Renders PDF pages to JPG at 150 or 300 DPI with page ranges and a ZIP download; runs locally, nothing is uploaded. Text-heavy pages look soft at 150 DPI.
+* [phil.on Images to PDF](https://philon.site/free-tools/images-to-pdf) - Places each image on its own PDF page in the order you choose; built in the browser with no upload. No OCR, so scanned text is not selectable.
 
 
 ### File Hosting/Sharing
@@ -184,6 +187,9 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [phil.on Background Remover](https://philon.site/free-tools/background-remover) - Removes image backgrounds with on-device WebGPU/WASM models; unlimited and watermark-free, nothing is sent to a server. Needs a reasonably modern browser, older phones fall back to slow WASM.
+* [phil.on Image Compressor](https://philon.site/free-tools/image-compress) - Compresses JPEG, PNG and WebP with MozJPEG and libwebp, up to 50 files per batch, entirely in the browser. Large PNGs take a while on low-end devices.
+* [phil.on Favicon and App Icon Generator](https://philon.site/free-tools/favicon-generator) - Turns one logo into favicon.ico plus Apple touch, Android and PWA icons and a web manifest, generated locally. A square source image gives the cleanest result.
 
 
 ### Music, Radio and Podcasts
@@ -217,6 +223,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [phil.on Metadata Remover](https://philon.site/free-tools/remove-metadata) - Re-encodes an image to strip EXIF, GPS and camera metadata before sharing, entirely in the browser. Re-encoding recompresses the image, so keep the original if you need it untouched.
 
 ### Programming Editors and IDEs
 
@@ -252,6 +259,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Acento JWT Decoder](https://www.acento.io/en/jwt-decoder/) - Decode and inspect JWT tokens (header, payload, signature) entirely in the browser; tokens are never sent to a server.
 * [Azimutt](https://azimutt.app) - Dynamic, interactive ER-style exploration for large and complex databases: search, follow relations, find paths, and build focused layouts incrementally; the explorer works with no account, though saving layouts and documentation may require one.
 * [Dadroit V Web](https://dadroit.com/vweb/) - Fast viewer for large JSON files (up to 50 MB in the browser) with a collapsible tree view, text/RegEx search, copy-path, and export of the whole file or a selected branch to JSON (formatted or minified) or CSV. Opens local files, pasted data, or URLs, including Basic/Bearer-authenticated API endpoints. Runs client-side, so no data leaves your machine.
+* [phil.on JSON Formatter](https://philon.site/free-tools/json-formatter) - Formats or minifies JSON with your chosen indentation, locally in the browser. It reports syntax errors but does not repair broken JSON.
+* [phil.on Diff Checker](https://philon.site/free-tools/diff-checker) - Compares two blocks of text and highlights added and removed lines, with the comparison running locally. Built for text only, not binary files.
 
 
 ### Search Engines
@@ -316,6 +325,7 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
+* [phil.on PDF Compressor](https://philon.site/free-tools/compress-pdf) - Shrinks PDFs with qpdf lossless packing plus selective in-place image recompression while keeping the text layer searchable; runs entirely in the browser with no upload and no daily limit. Very large files are slower on low-end phones.
 
 
 ### Miscellaneous
