@@ -103,6 +103,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [Yuzool PDF Tools](https://www.yuzool.com/pdf-tools/) - Fill in and sign, merge, split and compress PDFs, add or remove a password, and turn images into a PDF. Files are processed in the browser and never uploaded.
 
 <a name="drawing"></a>
 ### Drawing
@@ -278,6 +279,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [Boardbay](https://www.yuzool.com/class-board/) - Classroom screen for the board with a countdown timer, noise meter, random name picker, group maker, traffic light and work symbols. Boards are saved in the browser and the class list never leaves the device. No ads.
+* [Mathbay](https://www.yuzool.com/math-manipulatives/) - Virtual math manipulatives: base-ten blocks, fraction bars, a number line, a geoboard and algebra tiles, for teaching on a classroom board or at home.
 
 
 <a name="text-tools"></a>
