@@ -7,7 +7,7 @@
 
 Curated list of awesome web apps that work without requesting you to create an account.
 
-### Sponsor
+### Sponsorg
 
 > This project is sponsored by [Doola](https://partnersps.doola.com/vm9o3jyytzox) — US LLC formation and compliance for founders anywhere in the world. Use code **AVI** at checkout for 10% off any plan.
 
@@ -184,6 +184,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [WOBverse](https://wobverse.com/en/) - Photo editor and animator: animate parts of a photo, retouch, remove backgrounds and colorize, then export video, GIF or images. Photos are not uploaded to a server and there is no account or cookies. Heavier features need a capable device.
 
 
 ### Music, Radio and Podcasts
