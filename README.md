@@ -64,6 +64,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [PedalSort](https://pedalsort.com/tools) - Free no-login guitar pedalboard planning toolkit featuring a Signal Chain Order & Impedance Advisor (Fuzz-before-Buffer warnings and amp FX loop splitting), 6,307-pedal mA Power Calculator, true-scale 1:1 enclosure size comparator, and 72-circuit clone reference; focused on guitar/bass hardware specs rather than browser audio playback.
 
 
 ### Business and Finance
