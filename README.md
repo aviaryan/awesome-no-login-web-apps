@@ -103,6 +103,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [PDF Sign It — Signature Maker](https://pdf-sign-it.app/tools/signature-maker/) - Draw or type a transparent PNG signature locally in your browser with four ink colors, adjustable stroke width, and automatic margin trimming. No account, no server upload, and no ads (creates visual PNG signatures, not cryptographic certificates).
 
 <a name="drawing"></a>
 ### Drawing
