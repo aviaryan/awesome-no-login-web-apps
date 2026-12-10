@@ -7,7 +7,7 @@
 
 Curated list of awesome web apps that work without requesting you to create an account.
 
-### Sponsorg
+### Sponsor
 
 > This project is sponsored by [Doola](https://partnersps.doola.com/vm9o3jyytzox) — US LLC formation and compliance for founders anywhere in the world. Use code **AVI** at checkout for 10% off any plan.
 
