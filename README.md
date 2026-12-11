@@ -81,6 +81,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [Poppiday](https://poppiday.com/) - Share a birthday cake with a personal message in each slice, or invite friends to leave notes in a shared Advent calendar. Gifts open by link without an account.
 
 
 ### Document Editors
