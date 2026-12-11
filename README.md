@@ -134,6 +134,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [Printaro Image to 3MF](https://printaro-tools.com/convert/image-to-3mf) - Turn a picture into a multicolor 3MF or STL for 3D printing, with one part per color. Runs in the browser with no upload and no login; works best on logos and flat artwork, less well on photos.
 
 
 ### File Hosting/Sharing
