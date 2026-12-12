@@ -72,6 +72,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [Appbooks](https://oktaspot.com/appbooks/) - Turn App Store Connect financial reports and Google Play earnings reports into a balanced journal with CSV, Xero and QuickBooks exports, all in the browser with no account and no upload. The free worksheet shows everything, but the Year-End Pack's CSV and PDF exports cost $19 one-time, and it does not read Apple sales, subscription or tax reports.
 
 
 ### Communication
