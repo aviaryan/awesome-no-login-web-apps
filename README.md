@@ -328,6 +328,7 @@ To save the world from creating user accounts and installing software applicatio
 * [lmgtfy](http://lmgtfy.com/) - When your friends are too lazy to use Google on their own.
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
+* [Bridgelight](https://www.bridgelight.pet?lang=en) - Free online pet memorial: create a page with photos, letters and a 3D garden in about a minute, managed with a private link instead of an account; visitors can light a candle, leave flowers or write a letter by link. One free memorial per pet, no ads, no expiry.
 -----
 
 ## License
