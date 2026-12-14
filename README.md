@@ -185,6 +185,8 @@ To save the world from creating user accounts and installing software applicatio
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
 
+* [Nail Art Preference Brief](https://nailartlibrary.com/nail-art-generator/) - Combine six nail-art preferences into a copyable or downloadable text brief without an account; no image generation or professional suitability assessment.
+
 
 ### Music, Radio and Podcasts
 
