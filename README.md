@@ -292,6 +292,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Write.as](https://write.as/) - Cross-platform writing and publishing tool that supports Markdown and editing / deleting past posts.
 * [Emojify](https://madelinemiller.dev/apps/emojify/) - A tool to spice up text, lyrics, or poems by adding emojis.
 
+* [AI Video Ads UGC Prompt Generator](https://aivideoads.app/tools/ugc-prompt-generator) - Create three editable UGC ad script variants and video prompts from product details in the browser, then copy or download them as TXT without an account. Uses templates; does not render videos.
+
 
 <a name="utilities"></a>
 ### Utilities (uncategorized)
