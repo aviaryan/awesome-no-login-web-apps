@@ -329,6 +329,8 @@ To save the world from creating user accounts and installing software applicatio
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
 -----
+* [Word Ladder Game](https://getwordladder.com/) - Daily Word Ladder and 79,648-word Word Chain puzzle game with 3D birch tiles, shortest-path BFS solver, and printable ESL worksheets.
+
 
 ## License
 
