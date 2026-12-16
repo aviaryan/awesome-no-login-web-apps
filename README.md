@@ -164,6 +164,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
 
+* [VentNow](https://ventnow.top/) - Free virtual rage room with 50 tactile HTML5 Canvas, Matter.js, and WebGL physics smash and fidget toys that work without login.
+
 ### Graphics, Image and Design
 
 * [PhotoPea](https://www.photopea.com/) - Image editor that looks like Photoshop and has most of its features.
