@@ -12,6 +12,7 @@ Curated list of awesome web apps that work without requesting you to create an a
 > This project is sponsored by [Doola](https://partnersps.doola.com/vm9o3jyytzox) — US LLC formation and compliance for founders anywhere in the world. Use code **AVI** at checkout for 10% off any plan.
 
 ### Inspiration
+* [AI Cert Exams](https://aicertexams.com/free-claude-practice-test-no-signup) - Free Anthropic Claude certification practice tests (CCAR-F, CCDV-F, CCAO-F) with instant explanations and no sign-up required.
 
 To save the world from creating user accounts and installing software applications for every damn thing.
 
