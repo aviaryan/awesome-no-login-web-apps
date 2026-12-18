@@ -184,6 +184,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [Qiayan Compress Image to Target Size](https://tools.qiayanai.com/tools/compress-image-to-size/) - Compress a JPG, PNG or WebP image to fit a size limit such as 50 KB or 100 KB and download it as JPG or WebP; the file stays in your browser with no upload or login. Shortcoming: it re-encodes the image, so it targets file-size limits rather than lossless compression.
 
 
 ### Music, Radio and Podcasts
