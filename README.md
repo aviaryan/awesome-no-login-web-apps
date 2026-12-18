@@ -103,6 +103,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [YuzuKit Document Viewer](https://yuzukit.com/viewer/) - Opens HWP 5.0/HWPX, PDF, DOCX, XLSX, PPTX, legacy .doc/.xls/.ppt, ODT/ODS/ODP, RTF, EPUB, CSV, images and text in the browser without uploading anything; it only shows documents, so it cannot edit or save, and Hangul 3.0 or password-protected files will not open.
 
 <a name="drawing"></a>
 ### Drawing
