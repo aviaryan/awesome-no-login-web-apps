@@ -217,6 +217,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [Acquill AI-safe redactor](https://acquill.com/free-tools/ai-redactor) - Swaps SINs, bank account and card numbers, dates of birth and similar details in pasted text or a text, CSV, Word or PDF file for placeholders like [SIN-1] before you give it to an AI chatbot, then puts the real values back into the answer, all in the browser. Its finder is built for Canadian formats and can miss numbers written in other ways.
 
 ### Programming Editors and IDEs
 
