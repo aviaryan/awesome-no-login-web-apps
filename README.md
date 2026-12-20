@@ -103,6 +103,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [ArabPDF](https://arabpdf.com/) - PDF tools (merge, split, compress, PDF to Word, OCR) that keep Arabic text right to left; OCR does not read handwriting reliably.
 
 <a name="drawing"></a>
 ### Drawing
