@@ -213,6 +213,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [Redact Doctor](https://piclabs.app/tools/redact-doctor/) - Finds PDF redaction that only covers text (a black rectangle, white text on a light page, a hidden layer, text pushed off the page) and removes the characters from the file itself, then re-checks the saved file. Runs in the browser with nothing uploaded and no account. Text inside form fields or embedded objects cannot be edited, so it lists those instead.
 
 ### Programming Editors and IDEs
 
