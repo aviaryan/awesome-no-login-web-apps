@@ -287,6 +287,7 @@ To save the world from creating user accounts and installing software applicatio
 * [DiffNow](https://www.diffnow.com/) - Advanced, online and free File Difference checking, with options like Upload file, compare files by their links or Text Input.
 * [Write.as](https://write.as/) - Cross-platform writing and publishing tool that supports Markdown and editing / deleting past posts.
 * [Emojify](https://madelinemiller.dev/apps/emojify/) - A tool to spice up text, lyrics, or poems by adding emojis.
+* [iOnlineTools Remove Duplicate Lines](https://ionlinetools.com/remove-duplicate-lines) - Remove repeated lines from pasted text with optional case folding and whitespace trimming. Compares whole lines, not approximate matches.
 
 
 <a name="utilities"></a>
