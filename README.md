@@ -9,6 +9,8 @@ Curated list of awesome web apps that work without requesting you to create an a
 
 ### Inspiration
 
+
+- [Smartest Country](https://smartest-country.org/) - Free 5-question country trivia, speed math, color eye, and musical ear browser game with 200 flags and 1500 Country Elo.
 To save the world from creating user accounts and installing software applications for every damn thing.
 
 ### Some pointers
