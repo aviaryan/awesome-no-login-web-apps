@@ -213,6 +213,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [SafeKit](https://yjun-safekit.pages.dev/) - Checks suspicious text messages for scam or smishing signals on a 0-100 scale, flags potentially unfair clauses pasted from terms of service, and compresses images/PDFs, strips EXIF metadata and merges PDFs locally in the browser. Core tools need no account; an optional account saves history.
 
 ### Programming Editors and IDEs
 
