@@ -159,6 +159,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Payback 3 Map](https://payback3map.com/) - Companion map for the mobile open-world game Payback 3: 92 gang base icons and 63 named locations, searchable by name or base code, with a local captured-bases checklist that exports JSON. Unofficial fan-made, limited to Payback 3; no login or download required.
 
 ### Graphics, Image and Design
 
