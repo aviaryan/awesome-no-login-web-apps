@@ -274,6 +274,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [Aethel interview practice](https://aethel.pro/practice) - Practice job interview questions for your role and level, typed or spoken, or talk out loud with an AI interviewer for 3 minutes when a try is open. Each written answer gets an instant check that quotes your own words. The check looks for simple signs in the words, not their meaning, so it can be wrong.
 
 
 <a name="text-tools"></a>
