@@ -69,6 +69,8 @@ To save the world from creating user accounts and installing software applicatio
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
 
+* [GMV Free E-Commerce Calculators](https://gmv.dev/free-tools) - Six browser-only, zero-login e-commerce utilities: TikTok/Reels/Shorts 9:16 Safe-Zone Previewer, Product JSON-LD Schema Checker, Google Shopping Feed QA, Inventory ABC Calculator, E-Commerce Calendar, and RFM Customer Segmentation.
+
 
 ### Communication
 
