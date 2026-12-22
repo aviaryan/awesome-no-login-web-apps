@@ -159,6 +159,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) - Daily 5-tin kanji reading puzzle using real Japanese tea packaging terms (prefectures, cultivars, harvest flushes, and Reiwa dates) with spoiler-free share grids, a 10-tin mastery run, and head-to-head challenge links. Focused on Japanese tea vocabulary rather than general trivia; free with no login.
 
 ### Graphics, Image and Design
 
