@@ -60,6 +60,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) - Free sleep sounds in the browser: white, brown and pink noise, rain, ocean and binaural beats with a sleep timer. No account needed.
+* [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) - Play Earth's 7.83 Hz Schumann resonance tone generated live in the browser. No login, no data leaves the device.
 
 
 ### Business and Finance
@@ -290,6 +292,8 @@ To save the world from creating user accounts and installing software applicatio
 
 
 <a name="utilities"></a>
+
+
 ### Utilities (uncategorized)
 
 * [Dataflow kit](https://dataflowkit.com/dfk) - Extract structured data from Web pages.
@@ -312,7 +316,9 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
-
+* [PixApply YouTube Summarizer](https://pixapply.com/uygulama/youtube-summarizer) - Paste a YouTube link and get a timestamped summary in the browser. No account or upload needed.
+* [PixApply Water Eject](https://pixapply.com/uygulama/water-eject) - Eject water from your phone speaker with a calibrated 165 Hz tone generated on-device. Works in any mobile browser.
+* [PixApply Mosquito Repellent](https://pixapply.com/uygulama/mosquito-repellent) - Ultrasonic mosquito repellent that plays a quiet deterrent tone right in the browser. No app install or login.
 
 ### Miscellaneous
 
