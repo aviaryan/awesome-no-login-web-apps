@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [SpokesX Short-Form Video Tools](https://www.spokesx.com/tools) - Browser-based pre-production toolkit for short-form spokesperson videos: 9:16 TikTok/Reels/Shorts safe-zone overlay checker, spoken-word WPM script timer, production cost calculator, and synthetic media disclosure checklist (runs client-side without login; actual AI video rendering requires a paid account).
 
 
 ### Business and Finance
