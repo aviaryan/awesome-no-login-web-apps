@@ -91,6 +91,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Github.md](http://aviaryan.in/javascripts/github.md/) - Simple GitHub-style Markdown (GFM) preview with print feature.
 * [Markdown Live Preview](http://markdownlivepreview.com/) - Instant Markdown preview.
 * [StackEdit.io](https://stackedit.io/) - Rich in-browser markdown editor that works offline.
+* [PDFMDTools](https://pdfmdtools.com/markdown-to-pdf) - Review PDF page breaks and jump from outlined table rows to the Markdown source. Some remote images need a local copy.
 
 #### <a name="doc-eds-others"></a> Others
 
