@@ -213,6 +213,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [Swapshot](https://devx-rgb-cmd.github.io/swapshot/) - Replaces emails, names, keys and numbers in a screenshot with made-up ones in a matching font. Runs in the browser, so the picture is not uploaded. It can miss things, so check the result before sharing.
 
 ### Programming Editors and IDEs
 
