@@ -287,6 +287,7 @@ To save the world from creating user accounts and installing software applicatio
 * [DiffNow](https://www.diffnow.com/) - Advanced, online and free File Difference checking, with options like Upload file, compare files by their links or Text Input.
 * [Write.as](https://write.as/) - Cross-platform writing and publishing tool that supports Markdown and editing / deleting past posts.
 * [Emojify](https://madelinemiller.dev/apps/emojify/) - A tool to spice up text, lyrics, or poems by adding emojis.
+* [Improviser](https://tahamaknoo.github.io/improviser/) - Turns a messy request into a clear prompt you can paste into ChatGPT or any other AI. Runs fully in your browser, but it only writes the prompt, so you still need an AI app to use it.
 
 
 <a name="utilities"></a>
