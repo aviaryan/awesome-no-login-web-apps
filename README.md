@@ -274,6 +274,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [NOVIP Exam Countdown & Study Planner](https://www.novip.site/en/tools/exam-plan) - Track countdowns for multiple exams, generate backward revision milestones and export the study schedule, free with no account; the linked page is in English while the main NOVIP site UI is in Chinese.
 
 
 <a name="text-tools"></a>
