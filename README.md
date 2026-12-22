@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [PriceInfo Wallet delivery calculator](https://priceinfowallet.blogspot.com/p/compare-two-prices-with-delivery.html) - Compare two shops’ prices including delivery and see how much you save. Enter both quotes in the same currency. It does not convert currencies or fetch shipping rates.
 
 
 ### Communication
