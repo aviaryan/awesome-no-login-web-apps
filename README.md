@@ -131,6 +131,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
 
+* [AngleCue Subtitle Converter](https://anglecue.app/subtitle-converter) - Convert SRT, WebVTT, plain TXT, timestamped TXT, and Markdown entirely in your browser, generate paced SRT subtitles from plain text, shift timestamps by +/- seconds, and strip HTML/VTT styling tags with no login or upload; optional AI subtitle translation is rate-limited to 3/day without an account.
 
 ### File Hosting/Sharing
 
