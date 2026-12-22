@@ -8,6 +8,7 @@
 Curated list of awesome web apps that work without requesting you to create an account.
 
 ### Inspiration
+* [AI Cert Exams](https://aicertexams.com/free-claude-practice-test-no-signup) - Free Anthropic Claude certification practice tests (CCAR-F, CCDV-F, CCAO-F) with instant explanations and no sign-up required.
 
 To save the world from creating user accounts and installing software applications for every damn thing.
 
