@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [EditTextImage Blur & Redact](https://edittextimage.com/blur-text-in-image) - Free browser-local screenshot text redactor (solid black box, Depix-safe pixelation, or blur) with offline HTML5 Canvas processing, no watermark, and iOS Safari 16.7 MP canvas-buffer scaling (main AI text replacement requires an optional account, while local Canvas redaction and text overlays work with no login).
 
 
 ### Music, Radio and Podcasts
