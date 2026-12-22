@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [Tooleras PDF to Excel](https://tooleras.com/tools/pdf-to-excel) - Turns bank statements and other PDF tables into Excel or CSV in the browser and checks that the running balance adds up. Scans need a 31 MB download the first time and can contain misread digits.
 
 
 ### File Hosting/Sharing
@@ -213,6 +214,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [Tooleras Blur Faces](https://tooleras.com/tools/blur-faces) - Finds the faces in a photo and blurs, pixelates or blacks them out in the browser. You can add other areas by hand. It can miss faces seen from the side and does not work on videos.
 
 ### Programming Editors and IDEs
 
