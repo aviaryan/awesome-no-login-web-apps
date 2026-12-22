@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/) - Convert WhatsApp, Telegram, LINE, Slack, iMessage and other chat export files into a readable PDF locally in the browser. The free PDF is unlimited but carries branding; the numbered transcript for use as evidence is a one-time paid extra.
 
 
 ### File Hosting/Sharing
