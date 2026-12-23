@@ -292,6 +292,7 @@ To save the world from creating user accounts and installing software applicatio
 <a name="utilities"></a>
 ### Utilities (uncategorized)
 
+* [Free Tools Menu](https://freetoolsmenu.com) - Client-side browser utilities (word counter, percentage calculator, CSPRNG password generator, QR code generator, image converter, JSON formatter, WCAG contrast checker).
 * [Dataflow kit](https://dataflowkit.com/dfk) - Extract structured data from Web pages.
 * [E.gg Timer](http://e.ggtimer.com/) - Simple countdown timer application.
 * [QR Code Generator](http://zxing.appspot.com/generator/) - Different types of QR codes like contact info, WiFi, calendar etc supported.
