@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [PixelNoteStudio Severance, Unemployment & Leave Pay Calculator](https://pixelnotestudio.github.io/seller-delivery-calculators/severance-calculator/) - Estimates Korean severance pay and severance income tax, job-seeker allowance and unused annual leave payout in Korean and English; no account, single HTML file that works offline.
 
 
 ### Communication
