@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [CutPath SVG to DXF](https://rel8ble.github.io/cutpath/svg-to-dxf-for-silhouette/) - Convert an SVG to DXF cut lines for Silhouette Studio Basic Edition and set the width in inches. Runs in the browser, files are not uploaded. Outlines only, one file at a time.
 
 
 ### File Hosting/Sharing
