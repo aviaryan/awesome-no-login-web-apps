@@ -205,6 +205,7 @@ To save the world from creating user accounts and installing software applicatio
 
 ### Privacy, Security and Cryptography
 
+* [AI Origin Check](https://www.aiorigincheck.com) - Browser-only C2PA Content Credentials, EXIF/IPTC/XMP metadata, and hidden Unicode character checker with zero file uploads.
 * [Cryptii](https://cryptii.com) - Offers modular conversion, encoding and encryption with a wide variety of ciphers and methods.
 * [Encrypted Pastebin - Defuse.ca](https://defuse.ca/pastebin.htm) - Set password on your public pastes.
 * [jotti](https://virusscan.jotti.org) - Scan any suspicious file or email attachment for viruses.
