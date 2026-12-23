@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [TreasuryFlow Bank Duplicate Checker](https://treasuryflow.ai/tools/bank-duplicate-checker) - Drop a bank CSV export to flag duplicate vendor charges (same payee and amount within 7 days) and rising recurring charges locally in your browser; no account or upload required.
 
 
 ### Communication
