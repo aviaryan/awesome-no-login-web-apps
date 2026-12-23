@@ -213,6 +213,8 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [SealedInbox](https://sealedinbox.eu/) - Free German-hosted temporary email address for one-time sign-ups and verification codes; text-focused view without file attachments.
+* [Mailcheck](https://mailcheck.moersbergerit.de/en/) - Instant disposable and alias email address checker using syntax, MX records, and blocklists without storing addresses or sending SMTP probes.
 
 ### Programming Editors and IDEs
 
