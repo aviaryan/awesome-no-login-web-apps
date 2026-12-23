@@ -159,6 +159,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Bookillion](https://bookillion.io/) - Free daily books and reading rarity quiz with 7 timed prompts (25 seconds each): name authors, books, characters, fantasy/romance series, and adaptations where rarer valid answers score higher (10 to 100 points, 700 max). Includes Unlimited practice and a past-daily Archive; ad-supported, no account required.
 
 ### Graphics, Image and Design
 
