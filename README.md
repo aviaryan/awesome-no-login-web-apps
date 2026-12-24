@@ -324,6 +324,7 @@ To save the world from creating user accounts and installing software applicatio
 * [lmgtfy](http://lmgtfy.com/) - When your friends are too lazy to use Google on their own.
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
+* [Sablet](https://sablet.xn--udsye.art/) - Anonymous one-way reading room curated by a silent black cat; leave a note or fetch a stranger's wax-sealed page with zero sign-in and a local browser folio.
 -----
 
 ## License
