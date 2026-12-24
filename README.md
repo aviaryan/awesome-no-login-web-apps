@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [DitchPaid](https://ditchpaid.blogspot.com/) - Compresses an image to an exact target size (100 KB, 2 MB, or whatever number a form asks for) rather than a quality level, and converts between JPG, PNG and WebP, all in the browser with no upload and no account. Drawback: a small suite hosted on a blog rather than a polished single-purpose app, and its passport photo sizes cover eight countries only.
 
 
 ### Music, Radio and Podcasts
