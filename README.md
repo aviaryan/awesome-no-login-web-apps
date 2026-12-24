@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [OpenAndDone](https://openanddone.com/) - View and convert 3D printing and CAD files (STL, 3MF, OBJ, STEP, SVG, DXF) locally in the browser, with size and volume checks. Does not repair broken meshes or read DWG files.
 
 
 ### File Hosting/Sharing
