@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [VisaPhotos Online](https://visaphotos.fly.dev/) - Free visa photo compliance checker for 190+ countries. Upload a photo, get instant feedback on size, resolution, and background requirements. No signup, no account needed. Perfect for visa applicants, international students, and travelers.
 
 
 ### Music, Radio and Podcasts
