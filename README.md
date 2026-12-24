@@ -99,6 +99,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [Kadben PDF tools](https://kadben.com/tools/merge-pdf/) - Merge, split, compress, rotate and reorder PDF pages, add page numbers or a signature, and convert PDF to and from JPG and PNG. Files are processed in the browser and are not uploaded to a server; no watermark. Large files are limited by device memory; each tool page lists the file sizes tested.
 
 <a name="drawing"></a>
 ### Drawing
