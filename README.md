@@ -213,6 +213,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - MIT-licensed browser tool that audits PDFs 100% client-side (zero uploads, no account) to detect fake black-box redactions leaking underlying text, hidden annotations, and residual metadata. Shortcoming: read-only auditor (does not rewrite/strip PDFs in place) and does not run OCR on rasterized scanned pages.
 
 ### Programming Editors and IDEs
 
