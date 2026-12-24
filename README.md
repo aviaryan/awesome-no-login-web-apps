@@ -288,6 +288,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Write.as](https://write.as/) - Cross-platform writing and publishing tool that supports Markdown and editing / deleting past posts.
 * [Emojify](https://madelinemiller.dev/apps/emojify/) - A tool to spice up text, lyrics, or poems by adding emojis.
 
+* [Rapper Name Generator](https://rappernamegenerator.com/) - Create stage-name combinations, save a browser-local shortlist, and export it as plain text without an account; names are not checked for uniqueness or trademark availability.
 
 <a name="utilities"></a>
 ### Utilities (uncategorized)
