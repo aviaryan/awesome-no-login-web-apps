@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [Bank statement converter](https://traqxsoftware.com/mt940-camt053-to-csv) - Convert MT940 and CAMT.053 bank files to CSV in the browser, without uploading them, and check each statement against its opening and closing balances. It can't read PDF statements or spot every payment that appears in two files.
 
 
 ### File Hosting/Sharing
