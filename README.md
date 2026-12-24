@@ -180,6 +180,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [GlyphWall](https://glyphwall.pages.dev/) - 3,072 free CC0 SVG icons with an online icon composer (cutout badge layering) and instant SVG, JSX, and PNG export without login.
+* [OKLCH Studio](https://oklchstudio.pages.dev/) - Perceptually uniform OKLCH 50-950 color scale generator with 60/30/10 UI pairings, live WCAG/APCA contrast checks, and instant CSS/Tailwind export.
 
 
 ### Music, Radio and Podcasts
@@ -312,6 +314,7 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
+* [QRForge](https://qrforge-6t9.pages.dev/) - Permanent static QR code generator for URLs, Wi-Fi, and vCards that runs 100% offline in the browser with custom dots, center icons, live scanability contrast checks, and SVG/2048px PNG export.
 
 
 ### Miscellaneous
