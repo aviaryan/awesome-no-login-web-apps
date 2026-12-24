@@ -259,6 +259,7 @@ To save the world from creating user accounts and installing software applicatio
 * [ChooseMyPC](https://choosemypc.net/) - Search for the best combination of parts considering your requirements for your PC under a given budget.
 * [Flaticon](https://www.flaticon.com/) - Largest search engine for free icons.
 * [icon8](https://icons8.com/) - Designers, download the design stuff for free — icons, photos, UX illustrations, and music for your videos.
+* [DianSou](https://diansou.org/) - Free search engine for public Telegram channels, groups and posts across 24 languages, with no account needed; it also flags channels with fake subscribers or scam risk, but it only covers public Telegram content, not the wider web.
 
 
 ### Study and Education
