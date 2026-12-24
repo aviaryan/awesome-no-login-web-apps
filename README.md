@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [Craft Markdown](https://www.craftmarkdown.com/) - Convert PDF, Word, Excel, HTML, CSV and JSON files to Markdown in the browser, with no account and no file upload. Can't read scanned PDFs.
 
 
 ### File Hosting/Sharing
