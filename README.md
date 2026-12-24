@@ -213,6 +213,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [DMARC report reader](https://traqxsoftware.com/dmarc-report-reader) - Opens DMARC report files (XML, zip or gz) in the browser and shows who is sending email as your domain, without uploading them. It recognises only some large senders by name and shows the rest as IP addresses.
 
 ### Programming Editors and IDEs
 
