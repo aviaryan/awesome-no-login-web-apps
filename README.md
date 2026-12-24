@@ -159,6 +159,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Special Striker](https://games.poisongames.workers.dev/en/games/special-striker/) - A 3D first-person shooter that runs in the browser. Play 30 solo missions, or send a friend an invite link for 3v3 matches and co-op missions with up to 6 players. No account or install, but the page shows ads.
 
 ### Graphics, Image and Design
 
