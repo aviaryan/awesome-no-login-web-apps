@@ -41,6 +41,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Text based tools](#text-tools)
 * [Utilities (uncategorized)](#utilities)
 * [Miscellaneous](#miscellaneous)
+* [Region/Country-Specific](#regioncountry-specific)
 
 
 ### Audio and Video
@@ -324,6 +325,16 @@ To save the world from creating user accounts and installing software applicatio
 * [lmgtfy](http://lmgtfy.com/) - When your friends are too lazy to use Google on their own.
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
+
+<a name="regioncountry-specific"></a>
+### Region/Country-Specific
+
+#### China
+
+* [号通查 HaoTongCha](https://524900.xyz/) - Chinese-language pre-submission format checker for phone-number two-element (name + mobile) and legal-representative number verification, plus appeal-material guidance; checks run locally in the browser without an account, but it only flags format problems and does not decide whether a name and number match.
+* [号码通查 HaoMaCha](https://zangxixitech.cn/) - Chinese-language lookup for phone-number spam/sales marking labels across major Chinese platforms, free to query without an account; label removal is a paid per-request service via a partner, not free.
+* [练学宝 SkillXM](https://skillxm.cn/) - Chinese primary-school teaching tools (math practice sheets, handwriting copybooks, mental-arithmetic drills) usable in the browser without an account; freemium, with paid membership plans starting at CNY 2.9/month.
+
 -----
 
 ## License
