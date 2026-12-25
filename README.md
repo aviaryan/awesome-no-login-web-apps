@@ -312,6 +312,7 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
+* [Xuanshu (minglichart.win)](https://minglichart.win/en) - Account-free Chinese calendar calculators for BaZi Four Pillars, with longitude and equation-of-time correction, solar-term boundary notes, and a local PNG export. No account is required for the charts. Shortcoming: the program is proprietary, so the correction can be checked on the result page but not from a public source repository, and the reading is a traditional calendar structure rather than a scientific forecast.
 
 
 ### Miscellaneous
