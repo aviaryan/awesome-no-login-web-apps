@@ -274,6 +274,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [MahjongCard.org](https://mahjongcard.org/) - American mahjong for beginners: practice reading card lines against 14 tiles and see why a hand matches or not. Practice lines are written by the site and are not this year's official card.
 
 
 <a name="text-tools"></a>
