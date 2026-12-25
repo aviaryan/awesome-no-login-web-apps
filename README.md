@@ -159,6 +159,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Cat Sudoku](https://catsudoku.org/) - Free browser logic puzzle where you place one cat per row, column, and colored region with no diagonal touching. Includes 310 levels unlocking 9x9 Unlimited, a daily 7x7 challenge, and offline play without an account.
 
 ### Graphics, Image and Design
 
