@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [RayoKit 3D Printing Cost](https://3d.rayokit.com/en/3d-printing-cost/) - Price batches of 3D printed parts and export a quote without revealing costs. Does not read STL files; grams and hours come from your slicer.
 
 
 ### Communication
@@ -130,6 +131,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [RayoKit Excel & CSV](https://excel.rayokit.com/en/) - Convert CSV to XLSX keeping leading zeros and long codes, split large catalogues, compare price lists and remove duplicates. Files stay in the browser; up to 50 MB when converting.
 
 
 ### File Hosting/Sharing
