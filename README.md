@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [sselmo Vocal Remover](https://www.sselmo.com/en/vocal-remover) - Split a song into vocals, drums, bass, piano, guitar and other stems. The AI model runs on your device, so audio is not uploaded. It needs a one-time download of about 130-260 MB and is very slow on phones.
 
 
 ### Business and Finance
