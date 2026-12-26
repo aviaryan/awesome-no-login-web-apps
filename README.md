@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [CSV to ICS](https://ami3466.github.io/browser-extensions/tools/csv-to-ics.html) - Turns a spreadsheet of dates into an .ics file for Google Calendar, Outlook or Apple Calendar, in the browser with no upload. Reads US and day-first dates and lists the rows it cannot read. Does not create repeating events.
 
 
 ### File Hosting/Sharing
