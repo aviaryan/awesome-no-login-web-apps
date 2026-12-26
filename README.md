@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [CleanAudioTrack](https://cleanaudiotrack.com/) - Remove background noise from audio and video in your browser using RNNoise WebAssembly; no upload, no login, works offline after loading (exports 16-bit WAV audio only, not re-muxed MP4).
 
 
 ### Business and Finance
