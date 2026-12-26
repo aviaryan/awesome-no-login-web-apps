@@ -278,7 +278,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
-* [Finance Quest](https://financequest.fyi/calculators) - An adult money course with 62 calculators (paycheck, bank fees and more) that run on your own numbers, no ads and no bank sync. The calculators and chapters 1 to 3 need no account; figures are US-only and chapters 4 to 18 are paid.
+* [Finance Quest](https://financequest.fyi/calculators) - An adult money course with 62 calculators (paycheck, bank fees and more) that run on your own numbers, no ads and no bank sync. The calculators and chapters 1 to 6 need no account; figures are US-only and chapters 7 to 18 are paid.
 
 
 <a name="text-tools"></a>
