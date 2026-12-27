@@ -77,6 +77,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [Message Under the Tide](https://yorben.me/tide/) - Write a short message in the sand and share the link, the other person slides the sea away to read it. The message is stored in the link itself, so anyone with the link can read it.
 
 
 ### Document Editors
