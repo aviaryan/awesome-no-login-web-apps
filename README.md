@@ -132,6 +132,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
 
 
+* [300KB PDF](https://300kbpdf.com/) - 32 free PDF and image tools that run entirely in the browser: compress to an exact KB size, merge, split, crop, sign, OCR and convert. Files are never uploaded and no account is needed. Limitation: it is a toolbox rather than a full PDF editor, so editing existing text is not supported.
+
 ### File Hosting/Sharing
 
 * [Clyp](https://clyp.it/) - Audio sharing without limits, rich API.
