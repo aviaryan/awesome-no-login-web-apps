@@ -41,6 +41,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Text based tools](#text-tools)
 * [Utilities (uncategorized)](#utilities)
 * [Miscellaneous](#miscellaneous)
+* [Region/Country-Specific](#regioncountry-specific)
 
 
 ### Audio and Video
@@ -324,6 +325,12 @@ To save the world from creating user accounts and installing software applicatio
 * [lmgtfy](http://lmgtfy.com/) - When your friends are too lazy to use Google on their own.
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
+
+
+### Region/Country-Specific
+
+* [Exam Form Photo](https://free.akashmuni.com/form-photo/) - Crops and compresses a photo and signature to the size and KB limits of 18 Indian exam and ID forms, in the browser with no upload. Only knows Indian forms; for any other form you type the limits yourself.
+
 -----
 
 ## License
