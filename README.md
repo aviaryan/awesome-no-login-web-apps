@@ -263,6 +263,8 @@ To save the world from creating user accounts and installing software applicatio
 
 ### Study and Education
 
+- [NOVIP](https://novip.site/en) - 106 free browser tools for students (PDF, ID photo, grade calculators, OCR), no sign-up or watermark, files processed locally.
+
 * [Calculatoria Calculator](http://www.calculatoria.com/) - Scientific calculator online with progress stored on your system.
 * [WolframAlpha](https://www.wolframalpha.com) - Powerful computational knowledge engine. See [plotting graphs examples](https://www.wolframalpha.com/examples/PlottingAndGraphics.html) for help on how to plot graphs.
 * [Desmos Graphing Calculator](https://www.desmos.com/calculator) - Plot multiple 2D plots on same sheet, see graph intersections.
