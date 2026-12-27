@@ -180,6 +180,8 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [PictureEnhancer](https://pictureenhancer.io/) - AI photo enhancer for blurry, old or low-resolution photos. 3 photos a day without an account, output limited to 1024 px on the free tier; photos are processed on a server and deleted after 7 days.
+
 
 
 ### Music, Radio and Podcasts
