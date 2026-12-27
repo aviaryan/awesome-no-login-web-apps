@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [RedactFrame](https://redactframe.com/) - Offline browser tool to blur faces, license plates, chats, and leaked screen text in MP4/MOV videos and strip hidden GPS metadata with zero upload and no account required (free exports up to 30 seconds without watermark plus unlimited GPS removal; visual-only with no audio bleeping, desktop Chrome/Edge, one-time paid pass for longer videos).
 
 
 ### Business and Finance
