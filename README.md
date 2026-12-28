@@ -77,6 +77,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [hngt](https://hangouttt.me/) - Zero-account public video hangout directory and retro 2001 desktop-style lobby with instant WebRTC rooms.
 
 
 ### Document Editors
