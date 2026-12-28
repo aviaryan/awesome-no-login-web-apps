@@ -274,6 +274,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [PaperAloud](https://paperaloud.xiaomidi.fun/) - Browser-local academic PDF neural read-aloud app (Kokoro-82M via ONNX Runtime Web) that strips headers, citations, and references before speaking, with zero file uploads and no account required.
 
 
 <a name="text-tools"></a>
