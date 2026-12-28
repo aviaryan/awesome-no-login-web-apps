@@ -77,7 +77,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
-* [BloomForMe](https://bloomforme.com/) - Share a birthday garden where friends can plant private notes without an account. One note opens each midnight during the countdown.
+* [BloomForMe](https://bloomforme.com/) - Friends add flowers with private notes to a walking birthday bouquet. One note opens each morning at 7 AM. No account needed.
 
 
 ### Document Editors
