@@ -324,6 +324,7 @@ To save the world from creating user accounts and installing software applicatio
 * [lmgtfy](http://lmgtfy.com/) - When your friends are too lazy to use Google on their own.
 * [AlarmDJ](https://alarmdj.com) - Online Alarm clock, use MP3 files and YouTube videos as alarm.
 * [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading web app with 8-language support, daily readings, meditation music, and moon calendar.
+* [WishFromAll.com](https://wishfromall.com/en) - Group greeting cards: share one link and everyone adds a message or photo from their own phone. A free card holds up to 20 messages; bigger groups need a paid upgrade.
 -----
 
 ## License
