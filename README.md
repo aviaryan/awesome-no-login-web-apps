@@ -159,6 +159,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Eyebrow Simulator Game](https://eyebrowsimulatorgame.com/) - Free, ad-free browser ASMR eyebrow shaping game with 4 tactile tools (tweezers, razor, wax strip, pencil), synthesized Web Audio sound effects, live symmetry scoring, and 100% local photo brow try-on.
 
 ### Graphics, Image and Design
 
