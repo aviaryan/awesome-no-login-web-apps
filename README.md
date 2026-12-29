@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [ShrinkDeck](https://shrinkdeck.com) - Suite of 11 free PDF and image tools (exact-KB compression, merge, split, rotate, watermark, local AES-256 encryption/unlock, PDF↔Image, scan cleanup, and 7-format batch converter incl. HEIC, SVG, and ICO) running 100% client-side in your browser with zero uploads or logins.
 
 
 ### File Hosting/Sharing
