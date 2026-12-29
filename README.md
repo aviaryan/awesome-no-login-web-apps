@@ -133,7 +133,6 @@ To save the world from creating user accounts and installing software applicatio
 * [Bank Statement Converter](https://bank-statementconverter.com/) - Convert PDF bank statements to Excel, CSV or QuickBooks files; supports 675+ banks and can be tried free with no signup.
 
 
-
 ### File Hosting/Sharing
 
 * [Clyp](https://clyp.it/) - Audio sharing without limits, rich API.
