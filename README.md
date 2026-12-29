@@ -77,6 +77,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [Ruletka.life](https://ruletka.life/en) - Browser video chat for adults (18+) with random one-to-one and small group conversations for up to four people. No login is required. Some filters cost extra and matches depend on availability.
 
 
 ### Document Editors
