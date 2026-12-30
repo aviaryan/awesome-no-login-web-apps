@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [RIC Forex Trading Calculators](https://ricforex.com/en/calculators.html) - Position size, drawdown recovery and profit-share fee calculators for Forex, gold, index and Bitcoin traders. Runs in the browser in 8 languages; pip values are defaults and may need adjusting for your broker.
 
 
 ### Communication
