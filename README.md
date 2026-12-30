@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [Ambient Sound Mixer](https://idunblue.com/en/tools/ambient-sound-mixer/) - Mix sounds such as rain, waves, birdsong and brown noise, share the mix as a link or download it as an MP3 of up to 60 minutes. You cannot add your own sounds.
 
 
 ### Business and Finance
