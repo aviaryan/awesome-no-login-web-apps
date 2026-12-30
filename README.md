@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [Compress Image to Exact Size](https://unfck.site/tools/compress-image-to-size) - Compress a photo or signature to fit under a size limit in KB, as JPG or WebP. Runs in the browser with no upload. Very low limits also shrink the image dimensions, and the page shows ads.
 
 
 ### Music, Radio and Podcasts
