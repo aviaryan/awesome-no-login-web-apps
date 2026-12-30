@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [TextOrbit](https://textorbit.runlocaltools.com/) - On-device OCR for images, screenshots and multi-page scanned PDFs in 102 languages; single-file text extraction is free and unlimited, but batch OCR, searchable-PDF export and CSV/JSON export require the paid Pro version.
 
 
 ### File Hosting/Sharing
