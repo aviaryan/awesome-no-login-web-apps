@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [Quick Audio Test](https://quickaudiotest.com/) - Browser-based speaker, headphone, and microphone tester with left/right stereo checks, private local 10-second mic recording playback, bass rattle & stereo phase sweeps, and symptom-based troubleshooting. Runs 100% client-side with no uploads or login.
 
 
 ### Business and Finance
