@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [APEXER Free Preflight Tools](https://apexerai.com/en/free-tools) - 7 client-side browser utilities (no login, zero file upload) for RGB 255 white-background checking, batch white-padding ZIP export, tall image slicing, transparent PNG edge & sRGB checks, XMP/ICC/EXIF reading, multi-ratio crop previews, and 9:16 video safe zones.
 
 
 ### Music, Radio and Podcasts
