@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [Pixelnit](https://pixelnit.com/from-image) - Converts photos into printable cross-stitch (454 approximate DMC shades), crochet, knitting, and fuse bead charts locally in the browser with PNG and tiled A4 PDF export. No login required and no images uploaded; charts stay local with no cloud sync.
 
 
 ### Music, Radio and Podcasts
