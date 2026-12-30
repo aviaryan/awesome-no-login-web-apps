@@ -130,6 +130,7 @@ To save the world from creating user accounts and installing software applicatio
 * [freetools.site](https://freetools.site/) - Free online tools. Convert or edit documents, images, audio, video and more.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert XLSX, XLS, and CSV files into Markdown tables locally in the browser; no account or server upload required.
 * [Picute Subtitle Converter](https://picute.net/en/tools/srt-to-vtt-converter) - Convert subtitle files between SRT and VTT formats in the browser. No upload, no login.
+* [LocalPSTtoPDF](https://localpsttopdf.com/) - Open Outlook PST, OST and MSG files and EML or MBOX mail in the browser, read and search them, and save emails as PDF with their attachments and Bates page numbers. Files are read on your computer and are not uploaded; reading and searching are free. Free exports are limited to 3 emails each, 2 exports a week; more needs a one-time pass from $19.
 
 
 ### File Hosting/Sharing
