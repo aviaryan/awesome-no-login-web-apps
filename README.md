@@ -192,6 +192,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Anime Openings](http://openings.moe/) - Free anime radio, listen or download anime opening and ending videos.
 * [ongaku](https://ongaku.js.org/) - Online anime music radio, with [desktop port](https://github.com/Anshuman-Verma/ongaku-desktop).
 * [Radio Garden](http://radio.garden/) - Listen to thousands of radio stations worldwide by selecting a city on the globe.
+* [Calco](https://leofdezzz.github.io/calco/) - Free, open-source app that extracts the guitar from a song and suggests a matching amp, cabinet and EQ; audio is processed locally, and the suggested sound is only a starting point.
 
 
 ### Notepads and Notebooks
