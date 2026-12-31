@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [Mileage Log Rebuilder](https://tanglement.ai/mileage-log-rebuilder/?utm_source=awesome-no-login-web-apps&utm_medium=directory&utm_campaign=places-1231) - Rebuild a past mileage log from a Google Maps Timeline export, a calendar or a list; files stay on your computer. Saves the first 15 trips free, more needs a one-time $19 purchase.
 
 
 ### Communication
