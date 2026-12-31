@@ -68,6 +68,7 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [Appcanto Fee Calculator](https://appcanto.com/en/fee-calculator) - Calculate net mobile app proceeds across Apple App Store and Google Play (15% Small Business Program or 30% standard commission plus VAT/sales tax) directly in the browser without an account; estimates only and does not replace official store tax filings.
 
 
 ### Communication
