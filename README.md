@@ -213,6 +213,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [What Your Browser Leaks Checker](https://atavacron.com/headers/) - Shows the request headers, IP and network details, TLS and bot signals, and browser details your browser sends, each explained in plain English. Headers and network details show without JavaScript; browser details need it.
 
 ### Programming Editors and IDEs
 
