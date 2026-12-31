@@ -99,6 +99,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [onthisdevice PDF tools](https://onthisdevice.com/category/pdf) - 43 tools to merge, split, compress, edit, sign and password-protect PDFs in the browser, with no upload. Open source. Most tools take files up to 300 to 800 MB.
 
 <a name="drawing"></a>
 ### Drawing
