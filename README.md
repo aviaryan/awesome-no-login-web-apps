@@ -274,6 +274,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Abc-Map](https://abc-map.fr) - Create geographical maps, pick data from the data store, process data to create visualizations, export or share your maps online. 
 * [KeepFormula](https://keepformula.github.io/) - Keep Formula is a simple app to make your calculations easier.
 * [Random Animal Picker](https://randomanimalpicker.com/) - Discover real animals through photos, concise facts, source links, and related species without creating an account.
+* [JSONLocal Timetable Maker](https://jsonlocal.com/timetable-maker) - Turn a class timetable into one link for the class group, where each student sees their next class. It can read some timetable PDFs in the browser, but not scanned ones.
 
 
 <a name="text-tools"></a>
