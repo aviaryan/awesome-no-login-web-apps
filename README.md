@@ -68,6 +68,8 @@ To save the world from creating user accounts and installing software applicatio
 * [InvoiceToMe](https://invoiceto.me/) - Generate professional invoices from various templates with your company details.
 * [ShiftDispatch Schedule Builder](https://shiftdispatchhq.com/schedule-builder) - Build weekly staff schedules, import or export spreadsheets, print schedules, and optionally publish a read-only link without creating an account.
 * [QuoteChime](https://quotechime.pages.dev/?ref=awesomenologin#generator) - Draft a finite quote follow-up sequence for service businesses in the browser. It does not send messages or store customer details.
+* [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/) - Audit EU/UK Amazon orders for missing 3P VAT invoices, EU OSS vs local FBA VAT mismatches, and UK NI (XI/GB) flags locally in the browser with 4-sheet Excel/CSV and PDF ZIP export; free tier covers 5 orders/month and interactive VAT calculators without login (Chrome extension handles bulk Seller Central exports).
+* [Coupang Business Expense & Receipt Reconciler](https://coupang.metamirror.club/) - Deduplicate Coupang split deliveries, calculate net corporate card spend after Coupang Cash, and run browser-local Korean VAT and e-tax invoice penalty checks without login; free tier covers 20 orders/month and split-delivery VAT diagnostics (Chrome extension handles bulk MyCoupang exports).
 
 
 ### Communication
