@@ -287,6 +287,7 @@ To save the world from creating user accounts and installing software applicatio
 * [DiffNow](https://www.diffnow.com/) - Advanced, online and free File Difference checking, with options like Upload file, compare files by their links or Text Input.
 * [Write.as](https://write.as/) - Cross-platform writing and publishing tool that supports Markdown and editing / deleting past posts.
 * [Emojify](https://madelinemiller.dev/apps/emojify/) - A tool to spice up text, lyrics, or poems by adding emojis.
+* [Adawati Keyboard Layout Fixer](https://adawati.space/ar/keyboard-layout-fixer/) - Fixes Arabic text typed with an English keyboard layout (and the reverse), then translates it. Runs in the browser without an account; the interface is in Arabic only.
 
 
 <a name="utilities"></a>
