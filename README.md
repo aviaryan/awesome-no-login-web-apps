@@ -99,6 +99,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Browserpad](http://browserpad.org/) - A server-less plain text editor in the browser. Allows you to open and save plain text files.
 * [WriteURL](http://www.writeurl.com/) - A collaborative real-time online text editor.
 * [Tablesmit](https://tablesmit.com) - A minimalist table builder for analytical writing. Build, format, and export structured tables. No signup required.
+* [Kytral PDF suite](https://kytral.com/en/pdf-suite/) - Merge, split, compress, edit and convert PDFs, with chained steps on the same file. All files are processed in the browser, without an account. Available in English, French and Spanish; works offline for up to seven days after loading, and very large files depend on the device's memory.
 
 <a name="drawing"></a>
 ### Drawing
