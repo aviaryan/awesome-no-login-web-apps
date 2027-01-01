@@ -77,6 +77,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Videolink2](https://videolink2.me/start) - Video conference online. Link generated, share link to invite other participants.
 * [FaxZero](https://faxzero.com/) - Send an online fax for free.
 * [GoTeam](https://goteam.video/) - Video meeting rooms. Create any room like `goteam.video/some-room` . Username is asked after room creation.
+* [hooray](https://hooray.goodlittle.app) - Online group card for farewells, birthdays and work anniversaries; everyone signs one link from a phone without an account. Free up to 10 messages, $9 once for unlimited and a PDF copy. No file uploads.
 
 
 ### Document Editors
