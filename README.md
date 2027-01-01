@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [Cutwisp](https://cutwisp.com/) - Trim, compress and convert video and audio in the browser, make GIFs and transcribe speech with Whisper. Files are processed on the device with WebCodecs and not uploaded; speed depends on the device.
 
 
 ### Business and Finance
