@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [Timeline Visualizer](https://maptimelinevisualizer.com/) - Turn an on-device Google Maps Timeline JSON file or a typed city itinerary into a free, watermark-free 1080p 9:16 MP4 travel route video locally via WebCodecs with no account or file upload. World-scale Natural Earth map geometry only (no street-level zoom or day-by-day interactive browsing).
 
 
 ### Business and Finance
