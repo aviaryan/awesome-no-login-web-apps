@@ -60,6 +60,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [Argun Sound](https://sound.argun.dev/) - 100 small sound toys that run in the browser: drum machine, synths, metronome, tuner, ambient noise. English and Turkish. Most are simple single-page toys, not a full studio.
 
 
 ### Business and Finance
@@ -159,6 +160,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Argun Coop](https://coop.argun.dev/) - Multiplayer browser games such as chess, backgammon and draw-and-guess. Open a room and share one link, or play against bots.
 
 ### Graphics, Image and Design
 
