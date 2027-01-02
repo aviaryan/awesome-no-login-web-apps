@@ -180,6 +180,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [PrintSheet](https://tiny-web-tools.pages.dev/printsheet/) - Makes print-ready passport and visa photo sheets on A4, US Letter or 4x6 paper with automatic grid tiling and 300 DPI PNG or true-size PDF export; size presets are based on common official guides and need re-checking with the issuing authority. Runs entirely in the browser.
 
 
 ### Music, Radio and Podcasts
